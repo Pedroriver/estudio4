@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Estudio Interactiva</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Barra lateral de navegación -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>📚 la sociedad</h2>
+            <button id="theme-toggle" class="icon-btn" title="Cambiar tema">🌓</button>
+        </div>
+
+        <div class="progress-container">
+            <div class="progress-label">
+                <span>Progreso general</span>
+                <span id="progress-text">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#modulo-1" class="nav-item active">1. Conceptos Clave</a>
+            <a href="#modulo-2" class="nav-item">2. Desarrollo y Ejemplos</a>
+            <a href="#modulo-3" class="nav-item">3. Tarjetas de Repaso</a>
+            <a href="#modulo-4" class="nav-item">4. Autoevaluación</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <button id="reset-progress" class="btn-secondary">Reiniciar progreso</button>
+        </div>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="content">
+        <header class="top-bar">
+            <button id="menu-toggle" class="icon-btn mobile-only">☰</button>
+            <h1>La sociedad</h1>
+        </header>
+
+        <!-- MÓDULO 1 -->
+        <section id="modulo-1" class="study-card">
+            <div class="card-header">
+                <h2>1. Conceptos Clave</h2>
+                <label class="checkbox-container">
+                    <input type="checkbox" class="module-check" data-module="mod1">
+                    <span class="checkmark"></span>
+                    Completado
+                </label>
+            </div>
+            <p>“El concepto de sociedad muestra ejemplarmente en qué escasa medida los conceptos, como pretende Nietzsche, pueden definirse verbalmente afirmando que «en ellos se sintetiza semióticamente todo un proceso». La sociedad es esencialmente proceso; sobre ella dicen más las leyes de su evolución que cualquier invariante previa. Esto mismo prueban también los intentos de delimitar su concepto. Así, por ejemplo, si éste se determinara como la humanidad junto con todos los grupos en los que se divide y la forman, o de modo más simple, como la totalidad de los hombres que viven en una época determinada, se omitiría el sentido más propio del término sociedad. Esta definición, en apariencia sumamente formal, prejuzgaría que la sociedad es una sociedad de seres humanos, que es humana, que es absolutamente idéntica a sus sujetos; como si lo específicamente social no consistiera acaso en la preponderancia de las circunstancias sobre los hombres, que no son ya sino sus productos impotentes. ”</p>
+            
+            <div class="callout info">
+                <strong>💡 Definición importante:</strong>El objeto al que apunta el concepto de sociedad no es en sí mismo continuo desde el punto de vista racional. Tampoco es el universo de sus elementos; el concepto de sociedad no es simplemente una categoría dinámica, sino funcional. Para una aproximación inicial, aunque todavía demasiado abstracta, piénsese en la dependencia de todos los individuos respecto de la totalidad que forman. En ésta, todos dependen también de todos. El todo se mantiene únicamente gracias a la unidad de las funciones desempeñadas por sus partes. En general, cada uno de los individuos, para prolongar su vida, ha de desempeñar una función, y se le enseña a dar las gracias por tener una.
+            </div>
+
+            <ul>
+                <li><strong>Punto clave A:</strong> Decir que la sociedad es “la humanidad”, “el conjunto de grupos” o “la totalidad de los hombres de una época” es insuficiente. Esas fórmulas presuponen que la sociedad es idéntica a sus sujetos, cuando lo social consiste más bien en la preponderancia de las circunstancias sobre los individuos, que aparecen como productos impotentes de esas circunstancias..</li>
+                <li><strong>Punto clave B:</strong> No es una categoría meramente dinámica ni el universo de sus partes. Apunta a la dependencia recíproca entre individuos y totalidad: el todo se mantiene por la unidad de funciones que desempeñan sus partes; cada individuo debe cumplir una función para sobrevivir. De ahí que el concepto no pueda captarse inmediatamente ni verificarse como una ley científico-natural.</li>
+                <li><strong>Punto clave C:</strong> Las corrientes positivistas querrían eliminar el concepto de sociedad por “filosófico” o no verificable. Pero ese realismo es poco realista: aunque la sociedad no se obtiene por abstracción de hechos particulares, no hay hecho social que no esté determinado por la sociedad. La sociedad se manifiesta en situaciones fácticas.</li>
+                <li><strong>Punto clave D:</strong> Los conflictos particulares enmascaran antagonismos fundamentales.
+Conflictos típicos —superiores/subordinados— no son datos últimos e irreductibles. Remiten a antagonismos estructurales que producen conflictos según un proceso y una legalidad. El ejemplo de la “paz salarial” muestra cómo un fenómeno aparentemente local sólo se entiende por condiciones sociales más amplias.</li>
+            </ul>
+        </section>
+
+        <!-- MÓDULO 2 -->
+        <section id="modulo-2" class="study-card">
+            <div class="card-header">
+                <h2>2. Desarrollo y Ejemplos</h2>
+                <label class="checkbox-container">
+                    <input type="checkbox" class="module-check" data-module="mod2">
+                    <span class="checkmark"></span>
+                    Completado
+                </label>
+            </div>
+            <p>En virtud de su determinación funcional, el concepto de sociedad no puede captarse inmediatamente ni, a diferencia de las leyes científiconaturales, verificarse directamente. Ésta es la razón por la que las corrientes positivistas de la sociología querrían desterrarlo de la ciencia en tanto que reliquia filosófica. Pero este realismo es poco realista. Pues si la sociedad no puede obtenerse por abstracción a partir de hechos particulares ni aprehenderse como un factum, no hay factum social que no esté determinado por la sociedad. Ésta se manifiesta en las situaciones sociales fácticas. Conflictos típicos como los existentes entre superiores y subordinados no son algo último e irreductible, algo que pudiera circunscribirse al lugar de su ocurrencia. Más bien enmascaran antagonismos fundamentales. Los conflictos particulares no pueden subsumirse en éstos como lo particular en lo universal. Tales antagonismos producen conflictos aquí y ahora conforme a un proceso, a una legalidad. Así, la llamada paz salarial, estudiada desde muchos puntos de vista por la actual sociología empresarial, sólo sigue aparentemente las pautas marcadas por las condiciones existentes en una empresa y en un sector determinados.</p>
+            
+            <!-- Bloque desplegable para notas extra o soluciones -->
+            <details class="accordion">
+                <summary>Ver ejemplo práctico / Paso a paso</summary>
+                <div class="accordion-content">
+                    <p><strong>Paso 1:</strong> Planteamiento del problema o situación.</p>
+                    <p><strong>Paso 2:</strong> Aplicación de la teoría o fórmula.</p>
+                    <p><strong>Resultado:</strong> Conclusión final del ejemplo.</p>
+                </div>
+            </details>
+        </section>
+
+        <!-- MÓDULO 3: FLASHCARDS -->
+        <section id="modulo-3" class="study-card">
+            <div class="card-header">
+                <h2>3. Tarjetas de Repaso (Haz clic para voltear)</h2>
+                <label class="checkbox-container">
+                    <input type="checkbox" class="module-check" data-module="mod3">
+                    <span class="checkmark"></span>
+                    Completado
+                </label>
+            </div>
+
+            <div class="flashcards-grid">
+                <!-- Tarjeta 1 -->
+                <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                    <div class="flashcard-inner">
+                        <div class="flashcard-front">
+                            <p>¿Cuál es la pregunta o concepto 1?</p>
+                        </div>
+                        <div class="flashcard-back">
+                            <p>Esta es la respuesta o definición del concepto 1.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="flashcard" onclick="this.classList.toggle('flipped')">
+                    <div class="flashcard-inner">
+                        <div class="flashcard-front">
+                            <p>¿Cuál es la pregunta o concepto 2?</p>
+                        </div>
+                        <div class="flashcard-back">
+                            <p>Esta es la respuesta o definición del concepto 2.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MÓDULO 4: AUTOEVALUACIÓN -->
+        <section id="modulo-4" class="study-card">
+            <div class="card-header">
+                <h2>4. Autoevaluación Rápida</h2>
+                <label class="checkbox-container">
+                    <input type="checkbox" class="module-check" data-module="mod4">
+                    <span class="checkmark"></span>
+                    Completado
+                </label>
+            </div>
+
+            <div class="quiz-box">
+                <p class="quiz-question"><strong>Pregunta de prueba:</strong> ¿Cuál de las siguientes opciones es correcta según tus apuntes?</p>
+                <div class="quiz-options">
+                    <button class="quiz-btn" data-correct="false">Opción A: Respuesta incorrecta de ejemplo</button>
+                    <button class="quiz-btn" data-correct="true">Opción B: Respuesta correcta de ejemplo</button>
+                    <button class="quiz-btn" data-correct="false">Opción C: Otra opción incorrecta</button>
+                </div>
+                <p id="quiz-feedback" class="feedback-text"></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
